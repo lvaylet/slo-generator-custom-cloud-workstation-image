@@ -1,4 +1,4 @@
-FROM us-central1-docker.pkg.dev/cloud-workstations-images/predefined/code-oss@sha256:964d157b92337b5121a743c8475891f08979d87361f56b0e86e6a8b1355ea4f9
+FROM us-central1-docker.pkg.dev/cloud-workstations-images/predefined/code-oss@sha256:59f52468cc46b0f3af463fafaffc2e9bf81e2decb16dbb7c93cb8ed16f4bbcb3
 # Usage:
 #   Build with:
 #     docker build . -t code-oss-for-slo-generator
